@@ -1,0 +1,8 @@
+{
+  "id": "omega9.systray",
+  "type": "widget",
+  "title": "System tray",
+  "description": "The tray icons of apps running in the background",
+  "version": 1,
+  "released": "2026-12-24"
+}
